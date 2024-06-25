@@ -39,3 +39,11 @@ if component.Checked(sess, c, "Say") {
 }
 ```
 
+## Select
+
+This component will create a select dropdown list and return a string that it's selected.
+
+```go
+selValue := component.Select(s, selectCompCol, "Select", []string{"Value1", "Value2"})
+```
+
