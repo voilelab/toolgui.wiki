@@ -23,7 +23,7 @@ type RunFunc func(
 The page function will need three parameters:
 
 1. Session
-2. Root Container
+2. Main Container
 3. Sidebar Container
 
 ### Emoji (Optional)
