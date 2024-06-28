@@ -14,7 +14,10 @@ Title will show in navbar and browser title bar.
 ### Page Function
 
 ```go
-type RunFunc func(session *framework.Session, root *framework.Container, sidebar *framework.Container) error
+type RunFunc func(
+	session *framework.Session,
+	root *framework.Container,
+	sidebar *framework.Container) error
 ```
 
 The page function will need three parameters:
