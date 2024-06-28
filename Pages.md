@@ -1,33 +1,54 @@
-ToolGUI supports multi-page.
+# Pages
 
-## Example
+## Parameters
+
+### Name
+
+Name will be used as the path in URL. 
+For example, if the name of a page is `index`, then the path of the page will be `/index`.
+
+### Title
+
+Title will show in navbar and browser title bar.
+
+### Page Function
 
 ```go
-func Page1(_ *framework.Session, c *framework.Container) error {
-	c.AddComponent(component.NewTextComponent("page1"))
-	return nil
-}
-
-func Page2(_ *framework.Session, c *framework.Container) error {
-	c.AddComponent(component.NewTextComponent("page2"))
-	return nil
-}
-
-func main() {
-	e := executor.NewWebExecutor()
-	e.AddPageByConfig(&executor.PageConfig{
-		Name:  "page1",
-		Title: "Page1",
-		Emoji: "🐱",
-	}, Page1)
-	e.AddPageByConfig(&executor.PageConfig{
-		Name:  "page2",
-		Title: "Page2",
-		Emoji: "🔄",
-	}, Page2)
-	log.Println("Starting service...")
-	e.StartService(":3000")
-}
+type RunFunc func(session *framework.Session, root *framework.Container, sidebar *framework.Container) error
 ```
+
+The page function will need three parameters:
+
+1. Session
+2. Root Container
+3. Sidebar Container
+
+### Emoji (Optional)
+
+Emoji will be used as a icon on navbar and browser favicon. 
+
+## Multi Page
+
+ToolGUI supports multi-page.
+
+Example: https://github.com/mudream4869/toolgui/blob/main/examples/multipage/main.go
+
+## AddPage
+
+```go
+e.AddPage("index", "Index", Main)
+```
+
+## AddPageByConfig
+
+```go
+e.AddPageByConfig(&executor.PageConfig{
+	Name:  "page2",
+	Title: "Page2",
+	Emoji: "🔄",
+}, Page2)
+```
+
+
 
 
