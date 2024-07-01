@@ -15,7 +15,7 @@ component.Title(c2, "2")
 TBD
 
 ```go
-box := component.Box(c, "my_box")
+box := tclayout.Box(c, "my_box")
 ```
 
 ## Column
@@ -23,13 +23,13 @@ box := component.Box(c, "my_box")
 TBD
 
 ```go
-cols := component.Column(c, "my_col", 4)
+cols := tclayout.Column(c, "my_col", 4)
 ```
 
 ```go
-col1, col2 := component.Column2(c, "my_col")
+col1, col2 := tclayout.Column2(c, "my_col")
 ```
 
 ```go
-col1, col2, col3 := component.Column3(c, "my_col")
+col1, col2, col3 := tclayout.Column3(c, "my_col")
 ```
