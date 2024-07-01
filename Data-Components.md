@@ -8,5 +8,5 @@ type Foo struct {
   Y string `json:"y,omitempty"`
 }
 
-component.JSON(c, &Foo{x: 1, y:"2"})
+tcdata.JSON(c, &Foo{x: 1, y:"2"})
 ```
