@@ -1,4 +1,4 @@
-Welcome to the toolgui wiki!
+Welcome to the ToolGUI wiki!
 
 Demo page: https://toolgui-demo.fly.dev/
 
