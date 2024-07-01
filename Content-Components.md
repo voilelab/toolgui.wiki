@@ -3,7 +3,7 @@
 This component will create a title element.
 
 ```go
-component.Title(c, "Title")
+tccontent.Title(c, "Title")
 ```
 
 ## Subtitle
@@ -11,14 +11,14 @@ component.Title(c, "Title")
 This component will create a subtitle element.
 
 ```go
-component.Subtitle(c, "Subtitle")
+tccontent.Subtitle(c, "Subtitle")
 ```
 ## Text
 
 This component show texts.
 
 ```go
-component.Text(c, "hello world")
+tccontent.Text(c, "hello world")
 ```
 
 ## Image
@@ -26,7 +26,7 @@ component.Text(c, "hello world")
 This component shows image.
 
 ```go
-component.Image(c, "https://http.cat/100")
+tccontent.Image(c, "https://http.cat/100")
 ```
 
 ## Code
@@ -34,7 +34,7 @@ component.Image(c, "https://http.cat/100")
 This component shows highlighted code.
 
 ```go
-component.Code(titleCodeCol, `component.Title(titleCompCol, "Title")`, "go")
+tccontent.Code(titleCodeCol, `tccontent.Title(titleCompCol, "Title")`, "go")
 ```
 
 ## Markdown
@@ -42,7 +42,7 @@ component.Code(titleCodeCol, `component.Title(titleCompCol, "Title")`, "go")
 This component render markdown to html
 
 ```go
-component.Markdown(c, readme)
+tccontent.Markdown(c, readme)
 ```
 
 ## Divider
@@ -50,5 +50,5 @@ component.Markdown(c, readme)
 This component will create a horizontal line.
 
 ```go
-component.Divider(c)
+tccontent.Divider(c)
 ```
