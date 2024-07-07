@@ -52,7 +52,7 @@ ToolGUI currently doesn't provide built-in APIs for session-level cache manageme
 
 # State Level Cache
 
-State-level cache stores data specific to the current view or "page" displayed to the user.
+Concept: State-level cache stores data specific to the current view or "page" displayed to the user.
 This data lost when the user navigates away from the page or refreshes it.
 
 TBD
