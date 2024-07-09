@@ -1,7 +1,4 @@
-# App Level Cache
-
-Concept: An app-level cache stores data for the entire duration of the application's execution, from launch to termination.
-This cache is not provided by ToolGUI framework and needs to be implemented by the developer.
+# Cache
 
 Benefits:
 
@@ -12,6 +9,10 @@ application's overall performance.
 * Reduced resource usage: By avoiding redundant calculations and external data fetching,
 the app can conserve resources like CPU and network bandwidth.
 
+## App Level Cache
+
+Concept: An app-level cache stores data for the entire duration of the application's execution, from launch to termination.
+This cache is not provided by ToolGUI framework and needs to be implemented by the developer.
 
 For example:
 
@@ -44,13 +45,13 @@ This could involve periodically refreshing the cache or implementing mechanisms 
 * Memory Usage: App-level caches can consume memory. It's essential to choose appropriate data structures and
 cache eviction policies to balance performance gains with memory constraints.
 
-# Session Level Cache
+## Session Level Cache
 
 Concept: Session-level cache stores data specific to a user session within a web application.
 The data persists until the user session ends (browser closure, timeout, or explicit logout).
 ToolGUI currently doesn't provide built-in APIs for session-level cache management.
 
-# State Level Cache
+## State Level Cache
 
 Concept: State-level cache stores data specific to the current view or "page" displayed to the user.
 This data lost when the user navigates away from the page or refreshes it.
