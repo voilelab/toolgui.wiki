@@ -56,4 +56,30 @@ ToolGUI currently doesn't provide built-in APIs for session-level cache manageme
 Concept: State-level cache stores data specific to the current view or "page" displayed to the user.
 This data lost when the user navigates away from the page or refreshes it.
 
-TBD
+Example:
+
+```go
+func Main(p *framework.Params) error {
+	tccontent.Title(p.Main, "Example for Todo App")
+
+	var todos []string
+	err := p.State.GetObject("todos", &todos)
+	if err != nil {
+		return err
+	}
+
+	inp := tcinput.Textbox(p.State, p.Main, "Add todo")
+	if tcinput.Button(p.State, p.Main, "Add") {
+		todos = append(todos, inp)
+		p.State.Set("todos", todos)
+	}
+
+	for i, todo := range todos {
+		tccontent.TextWithID(p.Main,
+			fmt.Sprintf("%d: %s", i, todo),
+			fmt.Sprintf("todo_%d", i))
+	}
+
+	return nil
+}
+```
