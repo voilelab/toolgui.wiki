@@ -14,13 +14,10 @@ Title will show in navbar and browser title bar.
 ### Page Function
 
 ```go
-type RunFunc func(
-	session *framework.Session,
-	root *framework.Container,
-	sidebar *framework.Container) error
+type RunFunc func(p *framework.Params) error
 ```
 
-The page function will need three parameters:
+The `framework.Params` includes three parameters:
 
 1. Session
 2. Main Container
@@ -39,13 +36,13 @@ Example: https://github.com/mudream4869/toolgui/blob/main/examples/multipage/mai
 ## AddPage
 
 ```go
-e.AddPage("index", "Index", Main)
+app.AddPage("index", "Index", Main)
 ```
 
 ## AddPageByConfig
 
 ```go
-e.AddPageByConfig(&executor.PageConfig{
+app.AddPageByConfig(&executor.PageConfig{
 	Name:  "page2",
 	Title: "Page2",
 	Emoji: "🔄",
